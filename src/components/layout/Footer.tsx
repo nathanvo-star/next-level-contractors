@@ -20,7 +20,7 @@ export function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                     {/* Brand Column */}
                     <div className="space-y-4">
-                        <Logo />
+                        <Logo className="h-[50px] w-auto" />
                         <p className="text-gray-400 text-sm leading-relaxed">
                             Helping people take their dreams to the next level. Oahu's trusted
                             general contractor for luxury renovations and custom builds.
@@ -49,7 +49,7 @@ export function Footer() {
                             </li>
                             <li className="flex items-center text-gray-400">
                                 <Mail className="w-4 h-4 mr-3 text-electric-cyan" />
-                                <span>info@nextlevelcontractorshi.com</span>
+                                <a href="mailto:info@nextlevelcontractorshi.com" className="hover:text-white transition-colors">info@nextlevelcontractorshi.com</a>
                             </li>
                             <li className="flex items-start text-gray-400">
                                 <MapPin className="w-4 h-4 mr-3 text-electric-cyan mt-1" />
@@ -62,13 +62,19 @@ export function Footer() {
                     <div>
                         <h3 className="font-display font-bold text-white text-lg mb-4">Quick Links</h3>
                         <ul className="space-y-2">
-                            {["Home", "About Us", "Services", "Portfolio", "Contact"].map((item) => (
-                                <li key={item}>
+                            {[
+                                { name: "Home", href: "/" },
+                                { name: "About Us", href: "#about" },
+                                { name: "Services", href: "#services" },
+                                { name: "Portfolio", href: "#portfolio" },
+                                { name: "Contact", href: "#contact" }
+                            ].map((item) => (
+                                <li key={item.name}>
                                     <Link
-                                        href={`/${item.toLowerCase().replace(" ", "-")}`}
+                                        href={item.href}
                                         className="text-gray-400 hover:text-electric-cyan text-sm transition-colors"
                                     >
-                                        {item}
+                                        {item.name}
                                     </Link>
                                 </li>
                             ))}

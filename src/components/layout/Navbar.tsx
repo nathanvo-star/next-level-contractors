@@ -25,7 +25,7 @@ export function Navbar() {
                     {/* Logo */}
                     <div className="flex-shrink-0">
                         <Link href="/">
-                            <Logo />
+                            <Logo className="h-[60px] w-auto" />
                         </Link>
                     </div>
 
@@ -46,10 +46,12 @@ export function Navbar() {
 
                     {/* CTA Button */}
                     <div className="hidden md:block">
-                        <Button className="bg-electric-cyan text-deep-black hover:bg-electric-cyan/90 font-bold shadow-[0_0_15px_rgba(0,229,255,0.5)] transition-shadow duration-300">
-                            <Phone className="w-4 h-4 mr-2" />
-                            Get a Quote
-                        </Button>
+                        <Link href="#contact">
+                            <Button className="bg-electric-cyan text-deep-black hover:bg-electric-cyan/90 font-bold shadow-[0_0_15px_rgba(0,229,255,0.5)] transition-shadow duration-300">
+                                <Phone className="w-4 h-4 mr-2" />
+                                Get a Quote
+                            </Button>
+                        </Link>
                     </div>
 
                     {/* Mobile menu button */}
@@ -90,10 +92,12 @@ export function Navbar() {
                                 </Link>
                             ))}
                             <div className="pt-4 pb-2">
-                                <Button className="w-full bg-electric-cyan text-deep-black font-bold">
-                                    <Phone className="w-4 h-4 mr-2" />
-                                    Call Now
-                                </Button>
+                                <a href="tel:1234567890" className="block w-full">
+                                    <Button className="w-full bg-electric-cyan text-deep-black font-bold">
+                                        <Phone className="w-4 h-4 mr-2" />
+                                        Call Now
+                                    </Button>
+                                </a>
                             </div>
                         </div>
                     </motion.div>

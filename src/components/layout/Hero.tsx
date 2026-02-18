@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Phone, ChevronRight } from "lucide-react";
@@ -11,7 +12,7 @@ export function Hero() {
             <div
                 className="absolute inset-0 z-0 bg-cover bg-center opacity-40 bg-no-repeat"
                 style={{
-                    backgroundImage: "url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=2070&auto=format&fit=crop')", // Placeholder: Modern Kitchen
+                    backgroundImage: "url('/Photos/Teal_kitchen_.jpg')", // Updated: Real Asset
                 }}
             >
                 <div className="absolute inset-0 bg-gradient-to-t from-deep-black via-deep-black/60 to-transparent" />
@@ -52,14 +53,18 @@ export function Hero() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-                        <Button className="h-14 px-8 text-lg bg-electric-cyan text-deep-black font-bold hover:bg-electric-cyan/90 shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,229,255,0.6)] w-full sm:w-auto">
-                            Get Your Free Estimate
-                            <ChevronRight className="ml-2 w-5 h-5" />
-                        </Button>
-                        <Button variant="outline" className="h-14 px-8 text-lg border-white/20 text-white hover:bg-white/10 hover:border-electric-cyan/50 hover:text-electric-cyan w-full sm:w-auto">
-                            <Phone className="mr-2 w-5 h-5" />
-                            Call Now: 808-554-0894
-                        </Button>
+                        <Link href="#contact">
+                            <Button className="h-14 px-8 text-lg bg-electric-cyan text-deep-black font-bold hover:bg-electric-cyan/90 shadow-[0_0_20px_rgba(0,229,255,0.4)] transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,229,255,0.6)] w-full sm:w-auto">
+                                Get Your Free Estimate
+                                <ChevronRight className="ml-2 w-5 h-5" />
+                            </Button>
+                        </Link>
+                        <a href="tel:1234567890" className="w-full sm:w-auto">
+                            <Button variant="outline" className="h-14 px-8 text-lg border-white/20 text-white hover:bg-white/10 hover:border-electric-cyan/50 hover:text-electric-cyan w-full">
+                                <Phone className="mr-2 w-5 h-5" />
+                                Call Now
+                            </Button>
+                        </a>
                     </div>
                 </motion.div>
             </div>

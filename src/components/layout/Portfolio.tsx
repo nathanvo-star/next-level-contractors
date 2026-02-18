@@ -116,8 +116,8 @@ export function Portfolio() {
                     >
                         {/* Kitchen Remodel Placeholder */}
                         <ComparisonSlider
-                            beforeImage="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?q=80&w=2070&auto=format&fit=crop" // Old Kitchen
-                            afterImage="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=2070&auto=format&fit=crop" // Modern Kitchen
+                            beforeImage="/Photos/Old_Kitchen.jpg" // Real Asset: Old Kitchen
+                            afterImage="/Photos/Teal_kitchen_.jpg" // Real Asset: Teal Kitchen
                             label="Kitchen Remodel — Oahu, HI"
                         />
                     </motion.div>
@@ -130,11 +130,13 @@ export function Portfolio() {
                     >
                         {/* Property Restoration Placeholder */}
                         <ComparisonSlider
-                            beforeImage="https://images.unsplash.com/photo-1484154218962-a1c429d0c6d7?q=80&w=2074&auto=format&fit=crop" // Old Room
-                            afterImage="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop" // Modern Living Room
+                            beforeImage="/Photos/Image_2_NLC.jpg" // Real Asset
+                            afterImage="/Photos/Image_3_NLC.jpg" // Real Asset
                             label="Full Home Restoration — Kailua, HI"
                         />
                     </motion.div>
+
+
                 </div>
             </div>
         </section>
